@@ -1,14 +1,3 @@
-"""
-Heart Disease Prediction using Machine Learning
-Course : Machine Learning (CS3002)
-Models : Logistic Regression and Random Forest (both from the course handout)
-
-HOW TO RUN
-    pip install pandas numpy scikit-learn matplotlib
-    python heart_disease_prediction.py
-Keep 'cleaned_merged_heart_dataset.csv' in the same folder as this file.
-All graphs and the results table are saved in the 'outputs' folder.
-"""
 import os
 import numpy as np
 import pandas as pd
